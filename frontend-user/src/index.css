@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+        @apply bg-slate-50 text-slate-900 antialiased;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+}
+
+@theme {
+    --color-primary: #f97316;
+    --color-primary-dark: #ea580c;
+    --color-secondary: #0f172a;
+}
+
+.glass {
+    @apply bg-white/80 backdrop-blur-md border border-white/20;
+}
+
+.card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+}
